@@ -276,6 +276,17 @@ Transfers explicitly choose source values over destination values; they do not
 perform timestamp-based conflict resolution or automatic synchronization.
 ## Tests and packaging
 
+GitHub Actions runs on pushes, pull requests and manual dispatch. The
+[Tests and distributions workflow](.github/workflows/ci.yml) tests the installed
+package on Linux and Windows with Python 3.10, 3.11, 3.13 and 3.14. After all tests
+pass, it builds an sdist and a universal wheel from that sdist, validates package
+metadata and tests the installed wheel again.
+
+Download both files from **Actions → Tests and distributions → the successful
+run → Artifacts → sidecar-tools-distributions**. Artifacts are retained for 30
+days. This workflow does not publish to PyPI or create GitHub releases and needs
+no publishing credentials.
+
 ```shell
 python -m pip install -e ".[dev]"
 python -m unittest discover -s tests -v

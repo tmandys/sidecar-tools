@@ -1,0 +1,71 @@
+name: Tests and distributions
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Python ${{ matrix.python }} on ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ['3.10', '3.11', '3.13', '3.14']
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install package without runtime dependencies
+        run: python -m pip install --no-deps .
+      - name: Run tests against the installed package
+        run: python -m unittest discover -s tests -v
+      - name: Check CLI entry point
+        run: sidecar-tools --version
+
+  build:
+    name: Build wheel and sdist
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - name: Install build tools
+        run: python -m pip install build twine
+      - name: Build sdist and wheel from sdist
+        run: python -m build
+      - name: Validate distribution metadata
+        run: python -m twine check --strict dist/*
+      - name: Install wheel without runtime dependencies
+        run: python -m pip install --no-deps dist/*.whl
+      - name: Test built wheel
+        run: python -m unittest discover -s tests -v
+      - name: Check installed CLI
+        run: sidecar-tools --version
+      - name: Save distributions
+        uses: actions/upload-artifact@v7
+        with:
+          name: sidecar-tools-distributions
+          path: |
+            dist/*.whl
+            dist/*.tar.gz
+          if-no-files-found: error
+          retention-days: 30
