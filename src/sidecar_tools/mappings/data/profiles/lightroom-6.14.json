@@ -1,0 +1,2591 @@
+{
+  "schema_version": 1,
+  "id": "lightroom-6.14",
+  "catalog_id": "photo-metadata-1",
+  "application": "Adobe Photoshop Lightroom",
+  "versions": [
+    "6.14"
+  ],
+  "format": "xmp",
+  "format_versions": [],
+  "namespaces": {
+    "tiff": "http://ns.adobe.com/tiff/1.0/",
+    "exif": "http://ns.adobe.com/exif/1.0/",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "aux": "http://ns.adobe.com/exif/1.0/aux/",
+    "xmp": "http://ns.adobe.com/xap/1.0/",
+    "photoshop": "http://ns.adobe.com/photoshop/1.0/",
+    "xmpMM": "http://ns.adobe.com/xap/1.0/mm/",
+    "stEvt": "http://ns.adobe.com/xap/1.0/sType/ResourceEvent#",
+    "xmpRights": "http://ns.adobe.com/xap/1.0/rights/",
+    "Iptc4xmpCore": "http://iptc.org/std/Iptc4xmpCore/1.0/xmlns/",
+    "Iptc4xmpExt": "http://iptc.org/std/Iptc4xmpExt/2008-02-29/",
+    "plus": "http://ns.useplus.org/ldf/xmp/1.0/",
+    "lr": "http://ns.adobe.com/lightroom/1.0/",
+    "crs": "http://ns.adobe.com/camera-raw-settings/1.0/"
+  },
+  "policies": {
+    "selection": "Explicit profile selection. Do not fall back to the closest version; Settings.Version is not the sidecar schema version.",
+    "directions": "The transfer engine supports implemented codecs in either explicit direction. Application reopening remains unverified.",
+    "missing": "Absent source fields preserve destination values by default.",
+    "deletion": "delete_missing explicitly removes only shared, enabled, supported fields absent in the source.",
+    "empty_text": "An empty string is a present literal value, not deletion. Unsupported or ambiguous shapes abort transfer.",
+    "unmapped": "Patch the existing destination packet. Preserve XMP extensions, PLUS, qualifiers, unrelated struct members, development settings and unknown DOP entries.",
+    "loss": "Reject multi-value reductions; do not guess delimiters or discard values.",
+    "conflicts": "The selected direction explicitly chooses source values over destination values. No timestamp-based or three-way synchronization is performed.",
+    "validation": "Retain fixture marker text verbatim for analysis. Standards validation is separate; never silently truncate or normalize identifiers."
+  },
+  "fixtures": [
+    "tests/fixtures/lightroom/6/Horse.xmp"
+  ],
+  "fields": [
+    {
+      "field_id": "iptc.struct.CreatorContactInfo.address",
+      "properties": [
+        {
+          "path": [
+            "Iptc4xmpCore:CreatorContactInfo",
+            "Iptc4xmpCore:CiAdrExtadr"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            12
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.struct.CreatorContactInfo.city",
+      "properties": [
+        {
+          "path": [
+            "Iptc4xmpCore:CreatorContactInfo",
+            "Iptc4xmpCore:CiAdrCity"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            9
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.struct.CreatorContactInfo.country",
+      "properties": [
+        {
+          "path": [
+            "Iptc4xmpCore:CreatorContactInfo",
+            "Iptc4xmpCore:CiAdrCtry"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            11
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.creatorNames",
+      "properties": [
+        {
+          "path": [
+            "dc:creator"
+          ],
+          "value_type": "seq-text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            12
+          ]
+        }
+      ],
+      "codec": "singleton-seq",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Only a singleton creator is covered. Reject multiple creators by default; do not join names or discard all but the first."
+    },
+    {
+      "field_id": "iptc.jobtitle",
+      "properties": [
+        {
+          "path": [
+            "photoshop:AuthorsPosition"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            14
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.struct.CreatorContactInfo.emailwork",
+      "properties": [
+        {
+          "path": [
+            "Iptc4xmpCore:CreatorContactInfo",
+            "Iptc4xmpCore:CiEmailWork"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            10
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.struct.CreatorContactInfo.phonework",
+      "properties": [
+        {
+          "path": [
+            "Iptc4xmpCore:CreatorContactInfo",
+            "Iptc4xmpCore:CiTelWork"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            10
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.struct.CreatorContactInfo.postalCode",
+      "properties": [
+        {
+          "path": [
+            "Iptc4xmpCore:CreatorContactInfo",
+            "Iptc4xmpCore:CiAdrPcode"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            16
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.struct.CreatorContactInfo.region",
+      "properties": [
+        {
+          "path": [
+            "Iptc4xmpCore:CreatorContactInfo",
+            "Iptc4xmpCore:CiAdrRegion"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            10
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.struct.CreatorContactInfo.weburlwork",
+      "properties": [
+        {
+          "path": [
+            "Iptc4xmpCore:CreatorContactInfo",
+            "Iptc4xmpCore:CiUrlWork"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            13
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "legacy.category",
+      "properties": [
+        {
+          "path": [
+            "photoshop:Category"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            12
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields. The fixture markers exceed the legacy category constraints. Treat them as mapping probes, not valid production codes."
+    },
+    {
+      "field_id": "iptc.description",
+      "properties": [
+        {
+          "path": [
+            "dc:description"
+          ],
+          "value_type": "lang-alt",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            12
+          ]
+        }
+      ],
+      "codec": "lang-alt-default",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Read/write x-default only. Preserve other language alternatives in the existing XMP packet; report them as not representable in DOP. Missing x-default requires an explicit language choice."
+    },
+    {
+      "field_id": "iptc.captionWriter",
+      "properties": [
+        {
+          "path": [
+            "photoshop:CaptionWriter"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            23
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.headline",
+      "properties": [
+        {
+          "path": [
+            "photoshop:Headline"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            12
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "legacy.supplementalCategories",
+      "properties": [
+        {
+          "path": [
+            "photoshop:SupplementalCategories"
+          ],
+          "value_type": "bag-text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            16
+          ]
+        }
+      ],
+      "codec": "singleton-bag",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Only a singleton value is covered. Do not guess comma/semicolon splitting; reject multiple values until the DxO encoding is verified."
+    },
+    {
+      "field_id": "iptc.subjectCodes",
+      "properties": [
+        {
+          "path": [
+            "Iptc4xmpCore:SubjectCode"
+          ],
+          "value_type": "bag-text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            16
+          ]
+        }
+      ],
+      "codec": "singleton-bag",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Only a singleton value is covered. Do not guess comma/semicolon splitting; reject multiple values until the DxO encoding is verified. Preserve lexical values and leading zeros; fixture placeholders are not valid controlled-vocabulary examples."
+    },
+    {
+      "field_id": "iptc.cityName",
+      "properties": [
+        {
+          "path": [
+            "photoshop:City"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            9
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields. Map the legacy location field only; do not merge LocationCreated or LocationShown structures."
+    },
+    {
+      "field_id": "iptc.countryName",
+      "properties": [
+        {
+          "path": [
+            "photoshop:Country"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            12
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields. Map the legacy location field only; do not merge LocationCreated or LocationShown structures."
+    },
+    {
+      "field_id": "iptc.countryCode",
+      "properties": [
+        {
+          "path": [
+            "Iptc4xmpCore:CountryCode"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            2
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields. Map the legacy location field only; do not merge LocationCreated or LocationShown structures. Preserve lexical values and leading zeros; fixture placeholders are not valid controlled-vocabulary examples."
+    },
+    {
+      "field_id": "iptc.intellectualGenre",
+      "properties": [
+        {
+          "path": [
+            "Iptc4xmpCore:IntellectualGenre"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            16
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.sublocationName",
+      "properties": [
+        {
+          "path": [
+            "Iptc4xmpCore:Location"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            17
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields. Map the legacy location field only; do not merge LocationCreated or LocationShown structures."
+    },
+    {
+      "field_id": "iptc.sceneCodes",
+      "properties": [
+        {
+          "path": [
+            "Iptc4xmpCore:Scene"
+          ],
+          "value_type": "bag-text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            10
+          ]
+        }
+      ],
+      "codec": "singleton-bag",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Only a singleton value is covered. Do not guess comma/semicolon splitting; reject multiple values until the DxO encoding is verified. Preserve lexical values and leading zeros; fixture placeholders are not valid controlled-vocabulary examples."
+    },
+    {
+      "field_id": "iptc.provinceState",
+      "properties": [
+        {
+          "path": [
+            "photoshop:State"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            10
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields. Map the legacy location field only; do not merge LocationCreated or LocationShown structures."
+    },
+    {
+      "field_id": "iptc.usageTerms",
+      "properties": [
+        {
+          "path": [
+            "xmpRights:UsageTerms"
+          ],
+          "value_type": "lang-alt",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            22
+          ]
+        }
+      ],
+      "codec": "lang-alt-default",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Read/write x-default only. Preserve other language alternatives in the existing XMP packet; report them as not representable in DOP. Missing x-default requires an explicit language choice."
+    },
+    {
+      "field_id": "iptc.copyrightNotice",
+      "properties": [
+        {
+          "path": [
+            "dc:rights"
+          ],
+          "value_type": "lang-alt",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            14
+          ]
+        }
+      ],
+      "codec": "lang-alt-default",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Read/write x-default only. Preserve other language alternatives in the existing XMP packet; report them as not representable in DOP. Missing x-default requires an explicit language choice."
+    },
+    {
+      "field_id": "iptc.creditLine",
+      "properties": [
+        {
+          "path": [
+            "photoshop:Credit"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            16
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.instructions",
+      "properties": [
+        {
+          "path": [
+            "photoshop:Instructions"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            17
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.jobid",
+      "properties": [
+        {
+          "path": [
+            "photoshop:TransmissionReference"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            19
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.source",
+      "properties": [
+        {
+          "path": [
+            "photoshop:Source"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            11
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.title",
+      "properties": [
+        {
+          "path": [
+            "dc:title"
+          ],
+          "value_type": "lang-alt",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            10
+          ]
+        }
+      ],
+      "codec": "lang-alt-default",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Read/write x-default only. Preserve other language alternatives in the existing XMP packet; report them as not representable in DOP. Missing x-default requires an explicit language choice."
+    },
+    {
+      "field_id": "iptc.imageRating",
+      "properties": [
+        {
+          "path": [
+            "xmp:Rating"
+          ],
+          "value_type": "integer",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            1
+          ]
+        }
+      ],
+      "codec": "rating-0-to-5",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Existing transfer accepts 0..5 and rejects XMP -1. This is not a pick/reject mapping."
+    },
+    {
+      "field_id": "photo.colorLabel",
+      "properties": [
+        {
+          "path": [
+            "xmp:Label"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            10
+          ]
+        }
+      ],
+      "codec": "literal-label",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Existing transfer copies text only. Horse uses _LB_LABEL_; DxO uses Yellow. Display-color equivalence and custom-label acceptance are unverified."
+    },
+    {
+      "field_id": "photo.orientation",
+      "properties": [
+        {
+          "path": [
+            "tiff:Orientation"
+          ],
+          "value_type": "integer",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            1
+          ]
+        }
+      ],
+      "codec": "orientation-enum",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Direct TIFF orientation 1..8. User verified normal=1, left rotation=8, then horizontal flip=7 in PhotoLab; Horse has 8 in both formats. Remaining values follow the TIFF convention. No crop/straightening or pixel rotation."
+    },
+    {
+      "field_id": "photo.gpsLatitude",
+      "properties": [
+        {
+          "path": [
+            "exif:GPSLatitude"
+          ],
+          "value_type": "gps-coordinate",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            13
+          ]
+        }
+      ],
+      "codec": "degrees-to-xmp-latitude",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Signed decimal degrees; XMP degrees/minutes or degrees/minutes/seconds with N/S. Decimal arithmetic preserves source precision; application tests cover northern coordinates."
+    },
+    {
+      "field_id": "photo.gpsLongitude",
+      "properties": [
+        {
+          "path": [
+            "exif:GPSLongitude"
+          ],
+          "value_type": "gps-coordinate",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            13
+          ]
+        }
+      ],
+      "codec": "degrees-to-xmp-longitude",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Signed decimal degrees; XMP degrees/minutes or degrees/minutes/seconds with E/W. Decimal arithmetic preserves source precision; application tests cover eastern coordinates."
+    },
+    {
+      "field_id": "photo.gpsAltitude",
+      "properties": [
+        {
+          "path": [
+            "exif:GPSAltitude"
+          ],
+          "value_type": "rational",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            13
+          ]
+        },
+        {
+          "path": [
+            "exif:GPSAltitudeRef"
+          ],
+          "value_type": "integer",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": []
+        }
+      ],
+      "codec": "altitude-and-reference",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Signed metres in DOP; XMP nonnegative rational plus GPSAltitudeRef 0/1. Missing reference uses EXIF default 0 with a report warning. Negative cases are unit-tested; additional DxO application verification is pending."
+    },
+    {
+      "field_id": "iptc.keywords",
+      "properties": [
+        {
+          "path": [
+            "dc:subject"
+          ],
+          "value_type": "bag-text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            2,
+            8,
+            9
+          ]
+        }
+      ],
+      "codec": "keyword-paths",
+      "status": "unverified",
+      "enabled": true,
+      "notes": "Current DOP fixtures have empty keywords and Horse has flat XMP keywords. Hierarchy component order, separators, escaping, parent export and deletions require fixtures."
+    },
+    {
+      "field_id": "xmp.tiff.Make",
+      "properties": [
+        {
+          "path": [
+            "tiff:Make"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            5
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.tiff.Model",
+      "properties": [
+        {
+          "path": [
+            "tiff:Model"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            26
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.tiff.ImageWidth",
+      "properties": [
+        {
+          "path": [
+            "tiff:ImageWidth"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            4
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.tiff.ImageLength",
+      "properties": [
+        {
+          "path": [
+            "tiff:ImageLength"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            4
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.exif.ExifVersion",
+      "properties": [
+        {
+          "path": [
+            "exif:ExifVersion"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            4
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.exif.ExposureTime",
+      "properties": [
+        {
+          "path": [
+            "exif:ExposureTime"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            5
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.exif.ShutterSpeedValue",
+      "properties": [
+        {
+          "path": [
+            "exif:ShutterSpeedValue"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            15
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.exif.FNumber",
+      "properties": [
+        {
+          "path": [
+            "exif:FNumber"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            5
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.exif.ApertureValue",
+      "properties": [
+        {
+          "path": [
+            "exif:ApertureValue"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            15
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.exif.ExposureProgram",
+      "properties": [
+        {
+          "path": [
+            "exif:ExposureProgram"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            1
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.exif.ExposureBiasValue",
+      "properties": [
+        {
+          "path": [
+            "exif:ExposureBiasValue"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            3
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.exif.MaxApertureValue",
+      "properties": [
+        {
+          "path": [
+            "exif:MaxApertureValue"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            3
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.exif.MeteringMode",
+      "properties": [
+        {
+          "path": [
+            "exif:MeteringMode"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            1
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.exif.FocalLength",
+      "properties": [
+        {
+          "path": [
+            "exif:FocalLength"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            5
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.exif.CustomRendered",
+      "properties": [
+        {
+          "path": [
+            "exif:CustomRendered"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            1
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.exif.ExposureMode",
+      "properties": [
+        {
+          "path": [
+            "exif:ExposureMode"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            1
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.exif.WhiteBalance",
+      "properties": [
+        {
+          "path": [
+            "exif:WhiteBalance"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            1
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.exif.SceneCaptureType",
+      "properties": [
+        {
+          "path": [
+            "exif:SceneCaptureType"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            1
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.exif.FocalPlaneXResolution",
+      "properties": [
+        {
+          "path": [
+            "exif:FocalPlaneXResolution"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            11
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.exif.FocalPlaneYResolution",
+      "properties": [
+        {
+          "path": [
+            "exif:FocalPlaneYResolution"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            11
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.exif.FocalPlaneResolutionUnit",
+      "properties": [
+        {
+          "path": [
+            "exif:FocalPlaneResolutionUnit"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            1
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.exif.DateTimeOriginal",
+      "properties": [
+        {
+          "path": [
+            "exif:DateTimeOriginal"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            19
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.exif.PixelXDimension",
+      "properties": [
+        {
+          "path": [
+            "exif:PixelXDimension"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            4
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.exif.PixelYDimension",
+      "properties": [
+        {
+          "path": [
+            "exif:PixelYDimension"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            4
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.exif.GPSVersionID",
+      "properties": [
+        {
+          "path": [
+            "exif:GPSVersionID"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            7
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.exif.GPSImgDirection",
+      "properties": [
+        {
+          "path": [
+            "exif:GPSImgDirection"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            7
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.dc.format",
+      "properties": [
+        {
+          "path": [
+            "dc:format"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            17
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.aux.SerialNumber",
+      "properties": [
+        {
+          "path": [
+            "aux:SerialNumber"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            10
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.aux.LensInfo",
+      "properties": [
+        {
+          "path": [
+            "aux:LensInfo"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            19
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.aux.Lens",
+      "properties": [
+        {
+          "path": [
+            "aux:Lens"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            14
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.aux.ImageNumber",
+      "properties": [
+        {
+          "path": [
+            "aux:ImageNumber"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            3
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.aux.FlashCompensation",
+      "properties": [
+        {
+          "path": [
+            "aux:FlashCompensation"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            3
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.aux.OwnerName",
+      "properties": [
+        {
+          "path": [
+            "aux:OwnerName"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            7
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.aux.Firmware",
+      "properties": [
+        {
+          "path": [
+            "aux:Firmware"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            5
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.xmp.ModifyDate",
+      "properties": [
+        {
+          "path": [
+            "xmp:ModifyDate"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            19
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.xmp.CreateDate",
+      "properties": [
+        {
+          "path": [
+            "xmp:CreateDate"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            19
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.xmp.MetadataDate",
+      "properties": [
+        {
+          "path": [
+            "xmp:MetadataDate"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            25
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "iptc.dateCreated",
+      "properties": [
+        {
+          "path": [
+            "photoshop:DateCreated"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            19
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.photoshop.SidecarForExtension",
+      "properties": [
+        {
+          "path": [
+            "photoshop:SidecarForExtension"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            3
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.photoshop.EmbeddedXMPDigest",
+      "properties": [
+        {
+          "path": [
+            "photoshop:EmbeddedXMPDigest"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            32
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.xmpMM.DocumentID",
+      "properties": [
+        {
+          "path": [
+            "xmpMM:DocumentID"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            32
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.xmpMM.OriginalDocumentID",
+      "properties": [
+        {
+          "path": [
+            "xmpMM:OriginalDocumentID"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            32
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.xmpMM.InstanceID",
+      "properties": [
+        {
+          "path": [
+            "xmpMM:InstanceID"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            44
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.xmpRights.Marked",
+      "properties": [
+        {
+          "path": [
+            "xmpRights:Marked"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            5
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "iptc.webstatementRights",
+      "properties": [
+        {
+          "path": [
+            "xmpRights:WebStatement"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            19
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "iptc.additionalModelInfo",
+      "properties": [
+        {
+          "path": [
+            "Iptc4xmpExt:AddlModelInfo"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            19
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "iptc.maxAvailHeight",
+      "properties": [
+        {
+          "path": [
+            "Iptc4xmpExt:MaxAvailHeight"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            2
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "iptc.maxAvailWidth",
+      "properties": [
+        {
+          "path": [
+            "Iptc4xmpExt:MaxAvailWidth"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            2
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "iptc.digitalSourceType",
+      "properties": [
+        {
+          "path": [
+            "Iptc4xmpExt:DigitalSourceType"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            59
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "iptc.minorModelAgeDisclosure",
+      "properties": [
+        {
+          "path": [
+            "plus:MinorModelAgeDisclosure"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            38
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.plus.Version",
+      "properties": [
+        {
+          "path": [
+            "plus:Version"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            5
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "iptc.modelReleaseStatus",
+      "properties": [
+        {
+          "path": [
+            "plus:ModelReleaseStatus"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            38
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "iptc.imageSupplierImageId",
+      "properties": [
+        {
+          "path": [
+            "plus:ImageSupplierImageID"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            22
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "iptc.propertyReleaseStatus",
+      "properties": [
+        {
+          "path": [
+            "plus:PropertyReleaseStatus"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            38
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.crs.RawFileName",
+      "properties": [
+        {
+          "path": [
+            "crs:RawFileName"
+          ],
+          "value_type": "xml-attribute",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            9
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.exif.ISOSpeedRatings",
+      "properties": [
+        {
+          "path": [
+            "exif:ISOSpeedRatings"
+          ],
+          "value_type": "seq-text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            3
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.exif.Flash",
+      "properties": [
+        {
+          "path": [
+            "exif:Flash"
+          ],
+          "value_type": "struct",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": []
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.exif.UserComment",
+      "properties": [
+        {
+          "path": [
+            "exif:UserComment"
+          ],
+          "value_type": "lang-alt",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            16
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "xmp.xmpMM.History",
+      "properties": [
+        {
+          "path": [
+            "xmpMM:History"
+          ],
+          "value_type": "seq-struct",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": []
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "iptc.personInImageNames",
+      "properties": [
+        {
+          "path": [
+            "Iptc4xmpExt:PersonInImage"
+          ],
+          "value_type": "bag-text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            17
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "iptc.locationCreated",
+      "properties": [
+        {
+          "path": [
+            "Iptc4xmpExt:LocationCreated"
+          ],
+          "value_type": "bag-struct",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": []
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "iptc.locationsShown",
+      "properties": [
+        {
+          "path": [
+            "Iptc4xmpExt:LocationShown"
+          ],
+          "value_type": "bag-struct",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": []
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "iptc.organisationInImageNames",
+      "properties": [
+        {
+          "path": [
+            "Iptc4xmpExt:OrganisationInImageName"
+          ],
+          "value_type": "bag-text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            16
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "iptc.organisationInImageCodes",
+      "properties": [
+        {
+          "path": [
+            "Iptc4xmpExt:OrganisationInImageCode"
+          ],
+          "value_type": "bag-text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            16
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "iptc.eventName",
+      "properties": [
+        {
+          "path": [
+            "Iptc4xmpExt:Event"
+          ],
+          "value_type": "lang-alt",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            10
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "iptc.artworkOrObjects",
+      "properties": [
+        {
+          "path": [
+            "Iptc4xmpExt:ArtworkOrObject"
+          ],
+          "value_type": "bag-struct",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": [
+            7,
+            12
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "iptc.modelAges",
+      "properties": [
+        {
+          "path": [
+            "Iptc4xmpExt:ModelAge"
+          ],
+          "value_type": "bag-text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            8
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "iptc.registryEntries",
+      "properties": [
+        {
+          "path": [
+            "Iptc4xmpExt:RegistryId"
+          ],
+          "value_type": "bag-struct",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": []
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "iptc.modelReleaseDocuments",
+      "properties": [
+        {
+          "path": [
+            "plus:ModelReleaseID"
+          ],
+          "value_type": "bag-text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            15
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "iptc.suppliers",
+      "properties": [
+        {
+          "path": [
+            "plus:ImageSupplier"
+          ],
+          "value_type": "seq-struct",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": []
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "iptc.propertyReleaseDocuments",
+      "properties": [
+        {
+          "path": [
+            "plus:PropertyReleaseID"
+          ],
+          "value_type": "bag-text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            12
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "iptc.imageCreators",
+      "properties": [
+        {
+          "path": [
+            "plus:ImageCreator"
+          ],
+          "value_type": "seq-struct",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": []
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "iptc.copyrightOwners",
+      "properties": [
+        {
+          "path": [
+            "plus:CopyrightOwner"
+          ],
+          "value_type": "seq-struct",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": []
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "iptc.licensors",
+      "properties": [
+        {
+          "path": [
+            "plus:Licensor"
+          ],
+          "value_type": "bag-struct",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": []
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "preserve-only",
+      "enabled": true,
+      "notes": "Observed in Horse.xmp; no corresponding DOP field is established. Preserve the existing property, including structures and qualifiers."
+    },
+    {
+      "field_id": "photo.hierarchicalKeywords",
+      "properties": [
+        {
+          "path": [
+            "lr:hierarchicalSubject"
+          ],
+          "value_type": "bag-text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            2,
+            8,
+            9
+          ]
+        }
+      ],
+      "codec": "preserve-only",
+      "status": "unverified",
+      "enabled": true,
+      "notes": "Hierarchical keywords are distinct from flat IPTC keywords. No DOP hierarchy mapping is established by the current fixtures."
+    },
+    {
+      "field_id": "development.invert",
+      "properties": [
+        {
+          "path": [
+            "crs:ToneCurvePV2012"
+          ],
+          "value_type": "seq-text",
+          "constraints": {
+            "evidence": "user"
+          },
+          "observed_lengths": []
+        },
+        {
+          "path": [
+            "crs:ProcessVersion"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "user"
+          },
+          "observed_lengths": []
+        },
+        {
+          "path": [
+            "crs:ToneCurveName"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "user"
+          },
+          "observed_lengths": []
+        },
+        {
+          "path": [
+            "crs:ToneCurveName2012"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "user"
+          },
+          "observed_lengths": []
+        },
+        {
+          "path": [
+            "crs:ToneCurvePV2012Red"
+          ],
+          "value_type": "seq-text",
+          "constraints": {
+            "evidence": "user"
+          },
+          "observed_lengths": []
+        },
+        {
+          "path": [
+            "crs:ToneCurvePV2012Green"
+          ],
+          "value_type": "seq-text",
+          "constraints": {
+            "evidence": "user"
+          },
+          "observed_lengths": []
+        },
+        {
+          "path": [
+            "crs:ToneCurvePV2012Blue"
+          ],
+          "value_type": "seq-text",
+          "constraints": {
+            "evidence": "user"
+          },
+          "observed_lengths": []
+        }
+      ],
+      "codec": "development.invert",
+      "status": "implemented",
+      "enabled": true,
+      "access": [
+        "read",
+        "write"
+      ],
+      "notes": "Known application recipe; reads recognized explicit settings, errors on ambiguous/custom settings. Missing is distinct from false. Recipe paths are fixed; disable with an override if needed."
+    },
+    {
+      "field_id": "development.bw",
+      "properties": [
+        {
+          "path": [
+            "crs:Saturation"
+          ],
+          "value_type": "integer",
+          "constraints": {
+            "evidence": "user"
+          },
+          "observed_lengths": []
+        }
+      ],
+      "codec": "development.bw",
+      "status": "implemented",
+      "enabled": true,
+      "access": [
+        "read",
+        "write"
+      ],
+      "notes": "Known application recipe; reads recognized explicit settings, errors on ambiguous/custom settings. Missing is distinct from false. Recipe paths are fixed; disable with an override if needed."
+    }
+  ],
+  "applied_overrides": []
+}

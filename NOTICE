@@ -1,0 +1,28 @@
+sidecar-tools
+=============
+
+Original sidecar-tools code is licensed under the Apache License, Version 2.0.
+See LICENSE. The third-party material below retains its own license; it is not
+relicensed under Apache-2.0. The distribution's SPDX expression is
+Apache-2.0 AND CC-BY-4.0 because both kinds of material are included.
+
+IPTC Photo Metadata TechReference 2025.1
+--------------------------------------
+Copyright (c) 2025 IPTC, the International Press Telecommunications Council.
+All Rights Reserved.
+
+File: src/sidecar_tools/mappings/data/vendor/iptc-pmd-techreference_2025.1.json
+Upstream release: 2025-11-04T09:58:40+00:00
+Source: https://iptc.org/std/photometadata/specification/iptc-pmd-techreference_2025.1.json
+Documentation and data licensing:
+https://iptc.org/std/photometadata/documentation/techreference/
+
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+The license, including its warranty disclaimer, is in LICENSES/CC-BY-4.0.txt.
+
+The vendored JSON is redistributed without changes. At runtime, sidecar-tools
+converts definitions to Python objects, prefixes canonical field IDs and retains
+reference paths. Descriptions derived from IPTC helptext retain that provenance
+and remain covered by CC BY 4.0. No IPTC endorsement or certification is implied.
+Further attribution details are in sidecar_tools/mappings/data/NOTICE.md.

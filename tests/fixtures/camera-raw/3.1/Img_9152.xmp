@@ -1,0 +1,79 @@
+<x:xmpmeta xmlns:x='adobe:ns:meta/' x:xmptk='XMP toolkit 3.0-28, framework 1.6'>
+<rdf:RDF xmlns:rdf='http://www.w3.org/1999/02/22-rdf-syntax-ns#' xmlns:iX='http://ns.adobe.com/iX/1.0/'>
+
+ <rdf:Description rdf:about=''
+  xmlns:crs='http://ns.adobe.com/camera-raw-settings/1.0/'>
+  <crs:Version>3.1</crs:Version>
+  <crs:RawFileName>Img_9152.CR2</crs:RawFileName>
+  <crs:HasSettings>False</crs:HasSettings>
+  <crs:CropTop>0.180542</crs:CropTop>
+  <crs:CropLeft>0.218583</crs:CropLeft>
+  <crs:CropBottom>0.68004</crs:CropBottom>
+  <crs:CropRight>0.693182</crs:CropRight>
+  <crs:CropAngle>0</crs:CropAngle>
+  <crs:HasCrop>True</crs:HasCrop>
+ </rdf:Description>
+
+ <rdf:Description rdf:about=''
+  xmlns:exif='http://ns.adobe.com/exif/1.0/'>
+  <exif:ExposureTime>1/20</exif:ExposureTime>
+  <exif:ShutterSpeedValue>4321928/1000000</exif:ShutterSpeedValue>
+  <exif:FNumber>56/10</exif:FNumber>
+  <exif:ApertureValue>4970854/1000000</exif:ApertureValue>
+  <exif:ExposureProgram>3</exif:ExposureProgram>
+  <exif:ISOSpeedRatings>
+   <rdf:Seq>
+    <rdf:li>100</rdf:li>
+   </rdf:Seq>
+  </exif:ISOSpeedRatings>
+  <exif:DateTimeOriginal>2009-12-30T10:09:37+01:00</exif:DateTimeOriginal>
+  <exif:ExposureBiasValue>0/1</exif:ExposureBiasValue>
+  <exif:MeteringMode>5</exif:MeteringMode>
+  <exif:Flash rdf:parseType='Resource'>
+   <exif:Fired>False</exif:Fired>
+   <exif:Return>0</exif:Return>
+   <exif:Mode>2</exif:Mode>
+   <exif:Function>False</exif:Function>
+   <exif:RedEyeMode>False</exif:RedEyeMode>
+  </exif:Flash>
+  <exif:FocalLength>400/1</exif:FocalLength>
+ </rdf:Description>
+
+ <rdf:Description rdf:about=''
+  xmlns:aux='http://ns.adobe.com/exif/1.0/aux/'>
+  <aux:SerialNumber>1320723541</aux:SerialNumber>
+  <aux:Lens>100.0-400.0 mm</aux:Lens>
+ </rdf:Description>
+
+ <rdf:Description rdf:about=''
+  xmlns:pdf='http://ns.adobe.com/pdf/1.3/'>
+ </rdf:Description>
+
+ <rdf:Description rdf:about=''
+  xmlns:photoshop='http://ns.adobe.com/photoshop/1.0/'>
+ </rdf:Description>
+
+ <rdf:Description rdf:about=''
+  xmlns:tiff='http://ns.adobe.com/tiff/1.0/'>
+  <tiff:Make>Canon</tiff:Make>
+  <tiff:Model>Canon EOS DIGITAL REBEL XT</tiff:Model>
+  <tiff:DateTime>2009-12-30T10:09:37+01:00</tiff:DateTime>
+  <tiff:Orientation>1</tiff:Orientation>
+ </rdf:Description>
+
+ <rdf:Description rdf:about=''
+  xmlns:xap='http://ns.adobe.com/xap/1.0/'>
+  <xap:Rating>0</xap:Rating>
+ </rdf:Description>
+
+ <rdf:Description rdf:about=''
+  xmlns:dc='http://purl.org/dc/elements/1.1/'>
+  <dc:creator>
+   <rdf:Seq>
+    <rdf:li>unknown</rdf:li>
+   </rdf:Seq>
+  </dc:creator>
+ </rdf:Description>
+
+</rdf:RDF>
+</x:xmpmeta>

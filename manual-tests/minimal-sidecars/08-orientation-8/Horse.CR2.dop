@@ -1,0 +1,21 @@
+Sidecar = {
+    Date = "2026-12-31T20:52:52.870709Z",
+    Software = "DxO PhotoLab 10.4",
+    Source = {
+        Items = {
+            {
+    Name = "Horse.CR2",
+    Uuid = "09C0ACD0-680A-4A78-BA57-EB1A0DC63AE3",
+    CreationDate = "2026-12-31T20:52:52.870709Z",
+    ModificationDate = "2026-12-31T20:52:52.870709Z",
+    IPTC = {},
+    Orientation = 8,
+    Settings = {
+        Version = "21.3",
+    },
+},
+        },
+        Uuid = "461DA478-E70C-467A-B4D4-E4D7C8FC88DC",
+    },
+    Version = "21.0",
+}

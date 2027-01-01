@@ -1,0 +1,306 @@
+[
+  {
+    "directory": "00-empty",
+    "properties": {},
+    "expected": "No explicit development or orientation properties."
+  },
+  {
+    "directory": "01-orientation-1",
+    "properties": {
+      "photo.orientation": 1
+    },
+    "expected": "Normal"
+  },
+  {
+    "directory": "02-orientation-2",
+    "properties": {
+      "photo.orientation": 2
+    },
+    "expected": "Mirror horizontally"
+  },
+  {
+    "directory": "03-orientation-3",
+    "properties": {
+      "photo.orientation": 3
+    },
+    "expected": "Rotate 180 degrees"
+  },
+  {
+    "directory": "04-orientation-4",
+    "properties": {
+      "photo.orientation": 4
+    },
+    "expected": "Mirror vertically"
+  },
+  {
+    "directory": "05-orientation-5",
+    "properties": {
+      "photo.orientation": 5
+    },
+    "expected": "Transpose"
+  },
+  {
+    "directory": "06-orientation-6",
+    "properties": {
+      "photo.orientation": 6
+    },
+    "expected": "Rotate 90 degrees clockwise"
+  },
+  {
+    "directory": "07-orientation-7",
+    "properties": {
+      "photo.orientation": 7
+    },
+    "expected": "Transverse"
+  },
+  {
+    "directory": "08-orientation-8",
+    "properties": {
+      "photo.orientation": 8
+    },
+    "expected": "Rotate 90 degrees counterclockwise"
+  },
+  {
+    "directory": "09-invert-on",
+    "properties": {
+      "development.invert": true
+    },
+    "expected": "Inverted master curve."
+  },
+  {
+    "directory": "10-invert-off",
+    "properties": {
+      "development.invert": false
+    },
+    "expected": "Explicit identity master curve."
+  },
+  {
+    "directory": "11-bw-on",
+    "properties": {
+      "development.bw": true
+    },
+    "expected": "Desaturation to -100."
+  },
+  {
+    "directory": "12-bw-off",
+    "properties": {
+      "development.bw": false
+    },
+    "expected": "Explicit saturation 0."
+  },
+  {
+    "directory": "13-neutral",
+    "properties": {
+      "photo.orientation": 1,
+      "development.invert": false,
+      "development.bw": false
+    },
+    "expected": "Explicit normal orientation, identity curve and saturation 0."
+  },
+  {
+    "directory": "14-left-invert-false-bw-false",
+    "properties": {
+      "photo.orientation": 8,
+      "development.invert": false,
+      "development.bw": false
+    },
+    "expected": "Rotate left; inversion False; BW desaturation False."
+  },
+  {
+    "directory": "15-left-invert-false-bw-true",
+    "properties": {
+      "photo.orientation": 8,
+      "development.invert": false,
+      "development.bw": true
+    },
+    "expected": "Rotate left; inversion False; BW desaturation True."
+  },
+  {
+    "directory": "16-left-invert-true-bw-false",
+    "properties": {
+      "photo.orientation": 8,
+      "development.invert": true,
+      "development.bw": false
+    },
+    "expected": "Rotate left; inversion True; BW desaturation False."
+  },
+  {
+    "directory": "17-left-invert-true-bw-true",
+    "properties": {
+      "photo.orientation": 8,
+      "development.invert": true,
+      "development.bw": true
+    },
+    "expected": "Rotate left; inversion True; BW desaturation True."
+  },
+  {
+    "directory": "18-settings-version-only",
+    "properties": {},
+    "dop_structure": "Settings.Version only"
+  },
+  {
+    "directory": "19-settings-empty-overrides",
+    "properties": {},
+    "dop_structure": "Settings.Version + empty Overrides"
+  },
+  {
+    "directory": "20-selection-0-pick",
+    "properties": {
+      "iptc.title": "Horse metadata probe 0",
+      "iptc.headline": "Selection 0 / Red / rating 1",
+      "iptc.description": "Independent metadata probe 0. Unicode: Žluťoučký kůň.\nSecond line: & < >.",
+      "iptc.creatorNames": "Test Photographer 0",
+      "iptc.copyrightNotice": "Copyright 2026 Test Photographer 0",
+      "iptc.creditLine": "Test credit 0",
+      "iptc.source": "Manual fixture 0",
+      "iptc.instructions": "Manual interoperability test; preserve this text.",
+      "iptc.cityName": "Prague",
+      "iptc.countryName": "Czech Republic",
+      "iptc.imageRating": 1,
+      "photo.colorLabel": "Red"
+    },
+    "dop_should_process": 0,
+    "selection_meaning": "pick",
+    "selection_verification": "Manually verified in PhotoLab 10.4. No XMP selection flag."
+  },
+  {
+    "directory": "21-selection-1-reject",
+    "properties": {
+      "iptc.title": "Horse metadata probe 1",
+      "iptc.headline": "Selection 1 / Green / rating 5",
+      "iptc.description": "Independent metadata probe 1. Unicode: Žluťoučký kůň.\nSecond line: & < >.",
+      "iptc.creatorNames": "Test Photographer 1",
+      "iptc.copyrightNotice": "Copyright 2026 Test Photographer 1",
+      "iptc.creditLine": "Test credit 1",
+      "iptc.source": "Manual fixture 1",
+      "iptc.instructions": "Manual interoperability test; preserve this text.",
+      "iptc.cityName": "Vienna",
+      "iptc.countryName": "Austria",
+      "iptc.imageRating": 5,
+      "photo.colorLabel": "Green"
+    },
+    "dop_should_process": 1,
+    "selection_meaning": "reject",
+    "selection_verification": "Manually verified in PhotoLab 10.4. No XMP selection flag."
+  },
+  {
+    "directory": "22-selection-2-none",
+    "properties": {
+      "iptc.title": "Horse metadata probe 2",
+      "iptc.headline": "Selection 2 / Yellow / rating 0",
+      "iptc.description": "Independent metadata probe 2. Unicode: Žluťoučký kůň.\nSecond line: & < >.",
+      "iptc.creatorNames": "Test Photographer 2",
+      "iptc.copyrightNotice": "Copyright 2026 Test Photographer 2",
+      "iptc.creditLine": "Test credit 2",
+      "iptc.source": "Manual fixture 2",
+      "iptc.instructions": "Manual interoperability test; preserve this text.",
+      "iptc.cityName": "Berlin",
+      "iptc.countryName": "Germany",
+      "iptc.imageRating": 0,
+      "photo.colorLabel": "Yellow"
+    },
+    "dop_should_process": 2,
+    "selection_meaning": "none",
+    "selection_verification": "Manually verified in PhotoLab 10.4. No XMP selection flag."
+  },
+  {
+    "directory": "23-iptc-dop-only",
+    "purpose": "Isolate PhotoLab metadata read precedence",
+    "xmp_present": false,
+    "iptc_source": "tests/fixtures/images/Horse.xmp",
+    "expected_dop_iptc_fields": 30,
+    "manual_result": {
+      "application": "DxO PhotoLab 10.4",
+      "date": "2027-01-01",
+      "iptc_visible": "none",
+      "reported_by": "user"
+    }
+  },
+  {
+    "directory": "24-iptc-dop-and-xmp",
+    "purpose": "Isolate PhotoLab metadata read precedence",
+    "xmp_present": true,
+    "iptc_source": "tests/fixtures/images/Horse.xmp",
+    "expected_dop_iptc_fields": 30,
+    "manual_result": {
+      "application": "DxO PhotoLab 10.4",
+      "date": "2027-01-01",
+      "iptc_visible": "all",
+      "reported_by": "user"
+    }
+  },
+  {
+    "directory": "25-iptc-original-alone",
+    "purpose": "Exact original DOP, byte-for-byte; original IPTC markers.",
+    "xmp_present": false,
+    "expected_dop_iptc_fields": 30,
+    "comparison_sources": [
+      "ac/Horse.CR2.dop",
+      "ac/Horse3.CR2.dop"
+    ],
+    "manual_result": {
+      "application": "DxO PhotoLab 10.4",
+      "date": "2027-01-01",
+      "iptc_visible": "all",
+      "reported_by": "user"
+    }
+  },
+  {
+    "directory": "26-iptc-original-new-values",
+    "purpose": "Original DOP with only its 30 IPTC values replaced by the generated DOP values.",
+    "xmp_present": false,
+    "expected_dop_iptc_fields": 30,
+    "comparison_sources": [
+      "ac/Horse.CR2.dop",
+      "ac/Horse3.CR2.dop"
+    ],
+    "manual_result": {
+      "application": "DxO PhotoLab 10.4",
+      "date": "2027-01-01",
+      "iptc_visible": "all",
+      "reported_by": "user"
+    }
+  },
+  {
+    "directory": "27-iptc-original-minimal-settings",
+    "purpose": "Same as 26, with Settings replaced by Version = 21.3 only. All other original fields and UUIDs retained.",
+    "xmp_present": false,
+    "expected_dop_iptc_fields": 30,
+    "comparison_sources": [
+      "ac/Horse.CR2.dop",
+      "ac/Horse3.CR2.dop"
+    ],
+    "manual_result": {
+      "application": "DxO PhotoLab 10.4",
+      "date": "2027-01-01",
+      "iptc_visible": "all",
+      "reported_by": "user"
+    }
+  },
+  {
+    "directory": "28-iptc-generated-alone",
+    "purpose": "Exact generated DOP, byte-for-byte, renamed to the normal sidecar filename.",
+    "xmp_present": false,
+    "expected_dop_iptc_fields": 30,
+    "comparison_sources": [
+      "ac/Horse.CR2.dop",
+      "ac/Horse3.CR2.dop"
+    ],
+    "manual_result": {
+      "application": "DxO PhotoLab 10.4",
+      "date": "2027-01-01",
+      "iptc_visible": "all",
+      "reported_by": "user"
+    }
+  },
+  {
+    "directory": "29-iptc-generated-with-gps",
+    "purpose": "Minimal generated DOP including IPTC and GPS transferred from the Horse XMP",
+    "xmp_present": false,
+    "gps": {
+      "GPSLatitude": "49.316666694444444444444444444444444444444444444445",
+      "GPSLongitude": "14.233333305555555555555555555555555555555555555556",
+      "GPSAltitude": "499.0"
+    }
+  }
+]

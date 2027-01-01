@@ -1,0 +1,667 @@
+{
+  "schema_version": 1,
+  "id": "photo-metadata-1",
+  "fields": [
+    {
+      "id": "legacy.category",
+      "label": "contentCategory",
+      "logical_type": "text",
+      "description": "Project-defined metadata field: contentCategory.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "legacy.supplementalCategories",
+      "label": "contentOtherCategories",
+      "logical_type": "text",
+      "description": "Project-defined metadata field: contentOtherCategories.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "photo.colorLabel",
+      "label": "ColorLabel",
+      "logical_type": "text",
+      "description": "Project-defined metadata field: ColorLabel.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "photo.orientation",
+      "label": "Orientation",
+      "logical_type": "integer",
+      "description": "Project-defined metadata field: Orientation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "photo.gpsLatitude",
+      "label": "GPSLatitude",
+      "logical_type": "decimal",
+      "description": "Project-defined metadata field: GPSLatitude.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "photo.gpsLongitude",
+      "label": "GPSLongitude",
+      "logical_type": "decimal",
+      "description": "Project-defined metadata field: GPSLongitude.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "photo.gpsAltitude",
+      "label": "GPSAltitude",
+      "logical_type": "decimal",
+      "description": "Project-defined metadata field: GPSAltitude.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.tiff.Make",
+      "label": "tiff:Make",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.tiff.Model",
+      "label": "tiff:Model",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.tiff.ImageWidth",
+      "label": "tiff:ImageWidth",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.tiff.ImageLength",
+      "label": "tiff:ImageLength",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.exif.ExifVersion",
+      "label": "exif:ExifVersion",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.exif.ExposureTime",
+      "label": "exif:ExposureTime",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.exif.ShutterSpeedValue",
+      "label": "exif:ShutterSpeedValue",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.exif.FNumber",
+      "label": "exif:FNumber",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.exif.ApertureValue",
+      "label": "exif:ApertureValue",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.exif.ExposureProgram",
+      "label": "exif:ExposureProgram",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.exif.ExposureBiasValue",
+      "label": "exif:ExposureBiasValue",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.exif.MaxApertureValue",
+      "label": "exif:MaxApertureValue",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.exif.MeteringMode",
+      "label": "exif:MeteringMode",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.exif.FocalLength",
+      "label": "exif:FocalLength",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.exif.CustomRendered",
+      "label": "exif:CustomRendered",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.exif.ExposureMode",
+      "label": "exif:ExposureMode",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.exif.WhiteBalance",
+      "label": "exif:WhiteBalance",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.exif.SceneCaptureType",
+      "label": "exif:SceneCaptureType",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.exif.FocalPlaneXResolution",
+      "label": "exif:FocalPlaneXResolution",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.exif.FocalPlaneYResolution",
+      "label": "exif:FocalPlaneYResolution",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.exif.FocalPlaneResolutionUnit",
+      "label": "exif:FocalPlaneResolutionUnit",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.exif.DateTimeOriginal",
+      "label": "exif:DateTimeOriginal",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.exif.PixelXDimension",
+      "label": "exif:PixelXDimension",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.exif.PixelYDimension",
+      "label": "exif:PixelYDimension",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.exif.GPSVersionID",
+      "label": "exif:GPSVersionID",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.exif.GPSImgDirection",
+      "label": "exif:GPSImgDirection",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.dc.format",
+      "label": "dc:format",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.aux.SerialNumber",
+      "label": "aux:SerialNumber",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.aux.LensInfo",
+      "label": "aux:LensInfo",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.aux.Lens",
+      "label": "aux:Lens",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.aux.ImageNumber",
+      "label": "aux:ImageNumber",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.aux.FlashCompensation",
+      "label": "aux:FlashCompensation",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.aux.OwnerName",
+      "label": "aux:OwnerName",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.aux.Firmware",
+      "label": "aux:Firmware",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.xmp.ModifyDate",
+      "label": "xmp:ModifyDate",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.xmp.CreateDate",
+      "label": "xmp:CreateDate",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.xmp.MetadataDate",
+      "label": "xmp:MetadataDate",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.photoshop.SidecarForExtension",
+      "label": "photoshop:SidecarForExtension",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.photoshop.EmbeddedXMPDigest",
+      "label": "photoshop:EmbeddedXMPDigest",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.xmpMM.DocumentID",
+      "label": "xmpMM:DocumentID",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.xmpMM.OriginalDocumentID",
+      "label": "xmpMM:OriginalDocumentID",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.xmpMM.InstanceID",
+      "label": "xmpMM:InstanceID",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.xmpRights.Marked",
+      "label": "xmpRights:Marked",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.plus.Version",
+      "label": "plus:Version",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.crs.RawFileName",
+      "label": "crs:RawFileName",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.exif.ISOSpeedRatings",
+      "label": "exif:ISOSpeedRatings",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.exif.Flash",
+      "label": "exif:Flash",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.exif.UserComment",
+      "label": "exif:UserComment",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "xmp.xmpMM.History",
+      "label": "xmpMM:History",
+      "logical_type": "opaque",
+      "description": "Unmapped XMP property observed in Horse; preserve its original representation.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "photo.hierarchicalKeywords",
+      "label": "Hierarchical keywords",
+      "logical_type": "keyword-paths",
+      "description": "Keyword paths retaining parent-child relationships, separate from flat IPTC keywords.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "unknown"
+      }
+    },
+    {
+      "id": "development.invert",
+      "label": "Scan inversion",
+      "logical_type": "boolean",
+      "description": "Set a linear inverted master curve (true), or an identity master curve (false). Arbitrary curves cannot currently be decoded as a boolean.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "user"
+      }
+    },
+    {
+      "id": "development.bw",
+      "label": "BW desaturation",
+      "logical_type": "boolean",
+      "description": "Set saturation to -100 (true) or reset to zero (false), using the application-specific recipe. This is not a complete monochrome rendering mode.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "user"
+      }
+    },
+    {
+      "id": "photo.selection",
+      "label": "Selection",
+      "logical_type": "text",
+      "description": "Photo selection state: pick, reject or none. Independent of star rating. An absent property is not an explicit none.",
+      "description_source": null,
+      "standard": null,
+      "constraints": {
+        "evidence": "verified",
+        "notes": "Manually verified in PhotoLab 10.4"
+      }
+    }
+  ]
+}

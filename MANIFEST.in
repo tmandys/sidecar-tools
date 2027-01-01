@@ -1,0 +1,17 @@
+include LICENSE NOTICE
+include build.bat build.sh
+recursive-include LICENSES *.txt
+prune tests/fixtures
+include tests/fixtures/README.md
+recursive-include tests/fixtures/photolab *.dop
+recursive-include tests/fixtures/lightroom *.xmp
+recursive-include tests/fixtures/camera-raw *.xmp
+recursive-include tests/fixtures/lightcraft *.xmp
+recursive-include tests/fixtures/xmp-recipes *.xmp *.md
+prune docs
+include docs/licensing.md docs/metadata-mapping.md
+include docs/properties.md docs/transfer-batch.md docs/transfer.md docs/xmp.md
+include docs/sidecar-creation.md
+recursive-include examples *.json
+recursive-include tests *.py
+recursive-include scripts *.py

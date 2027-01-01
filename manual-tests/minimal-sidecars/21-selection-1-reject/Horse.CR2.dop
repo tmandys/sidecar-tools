@@ -1,0 +1,34 @@
+Sidecar = {
+    Date = "2026-12-31T21:29:48.508608Z",
+    Software = "DxO PhotoLab 10.4",
+    Source = {
+        Items = {
+            {
+                Name = "Horse.CR2",
+                Uuid = "01D2C687-126B-45C4-897A-A96837507F9F",
+                CreationDate = "2026-12-31T21:29:48.508608Z",
+                ModificationDate = "2026-12-31T21:29:48.508608Z",
+                IPTC = {
+                    statusTitle = "Horse metadata probe 1",
+                    contentHeadline = "Selection 1 / Green / rating 5",
+                    contentDescription = "Independent metadata probe 1. Unicode: Žluťoučký kůň.\nSecond line: & < >.",
+                    contactCreator = "Test Photographer 1",
+                    statusCopyrightNotice = "Copyright 2026 Test Photographer 1",
+                    statusCreditLine = "Test credit 1",
+                    statusSource = "Manual fixture 1",
+                    statusInstructions = "Manual interoperability test; preserve this text.",
+                    imageCity = "Vienna",
+                    imageCountry = "Austria",
+                },
+                Settings = {
+                    Version = "21.3",
+                },
+                Rating = 5,
+                ColorLabel = "Green",
+                ShouldProcess = 1,
+            },
+        },
+        Uuid = "DC944CAB-7FB1-4116-B0B3-F6C3C5A88AF5",
+    },
+    Version = "21.0",
+}

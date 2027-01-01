@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "profile": "lightroom-6.14",
+  "fields": {
+    "iptc.countryCode": {
+      "properties": [
+        {
+          "path": ["Iptc4xmpCore:CountryCode"],
+          "value_type": "text",
+          "constraints": {
+            "min_length": 2,
+            "max_length": 2,
+            "length_unit": "characters",
+            "evidence": "user",
+            "notes": "Example local policy requiring two-character country codes; not a verified Lightroom restriction."
+          },
+          "observed_lengths": [2]
+        }
+      ]
+    }
+  }
+}

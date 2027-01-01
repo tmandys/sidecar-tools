@@ -1,0 +1,37 @@
+Sidecar = {
+    Date = "2026-12-31T20:52:53.358954Z",
+    Software = "DxO PhotoLab 10.4",
+    Source = {
+        Items = {
+            {
+    Name = "Horse.CR2",
+    Uuid = "6D599E3C-5F1B-4954-B114-E7D0E610C5D8",
+    CreationDate = "2026-12-31T20:52:53.358954Z",
+    ModificationDate = "2026-12-31T20:52:53.358954Z",
+    IPTC = {},
+    Orientation = 8,
+    Settings = {
+        Overrides = {
+            ToneCurveMasterPoints = {
+                0,
+                0,
+                1,
+                1,
+            },
+            ToneCurveMasterGamma = 1,
+            ToneCurveActive = true,
+            ColorGradingActive = true,
+            HSLMaster = {
+                Hue = 0,
+                Saturation = 0,
+            },
+            HSLActive = true,
+        },
+        Version = "21.3",
+    },
+},
+        },
+        Uuid = "9F2358AE-2481-46B2-BA7F-4FB8043C059E",
+    },
+    Version = "21.0",
+}

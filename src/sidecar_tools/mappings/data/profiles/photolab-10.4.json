@@ -1,0 +1,1203 @@
+{
+  "schema_version": 1,
+  "id": "photolab-10.4",
+  "catalog_id": "photo-metadata-1",
+  "application": "DxO PhotoLab",
+  "versions": [
+    "10.4"
+  ],
+  "format": "dop",
+  "format_versions": [
+    "21.0"
+  ],
+  "namespaces": {},
+  "policies": {
+    "selection": "Explicit profile selection. Do not fall back to the closest version; Settings.Version is not the sidecar schema version.",
+    "directions": "The transfer engine supports implemented codecs in either explicit direction. Application reopening remains unverified.",
+    "missing": "Absent source fields preserve destination values by default.",
+    "deletion": "delete_missing explicitly removes only shared, enabled, supported fields absent in the source.",
+    "empty_text": "An empty string is a present literal value, not deletion. Unsupported or ambiguous shapes abort transfer.",
+    "unmapped": "Patch the existing destination packet. Preserve XMP extensions, PLUS, qualifiers, unrelated struct members, development settings and unknown DOP entries.",
+    "loss": "Reject multi-value reductions; do not guess delimiters or discard values.",
+    "conflicts": "The selected direction explicitly chooses source values over destination values. No timestamp-based or three-way synchronization is performed.",
+    "validation": "Retain fixture marker text verbatim for analysis. Standards validation is separate; never silently truncate or normalize identifiers."
+  },
+  "fixtures": [
+    "tests/fixtures/photolab/10.4/Test01.jpg.dop",
+    "tests/fixtures/Horse.CR2.dop"
+  ],
+  "fields": [
+    {
+      "field_id": "iptc.struct.CreatorContactInfo.address",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "contactAddress"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            9
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.struct.CreatorContactInfo.city",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "contactCity"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            6
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.struct.CreatorContactInfo.country",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "contactCountry"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            9
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.creatorNames",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "contactCreator"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            9
+          ]
+        }
+      ],
+      "codec": "singleton-seq",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Only a singleton creator is covered. Reject multiple creators by default; do not join names or discard all but the first."
+    },
+    {
+      "field_id": "iptc.jobtitle",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "contactCreatorsJobTitle"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            20
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.struct.CreatorContactInfo.emailwork",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "contactEmail"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            7
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.struct.CreatorContactInfo.phonework",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "contactPhone"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            7
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.struct.CreatorContactInfo.postalCode",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "contactPostalCode"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            13
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.struct.CreatorContactInfo.region",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "contactState"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            7
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.struct.CreatorContactInfo.weburlwork",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "contactWebsite"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            9
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "legacy.category",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "contentCategory"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            10
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields. The fixture markers exceed the legacy category constraints. Treat them as mapping probes, not valid production codes."
+    },
+    {
+      "field_id": "iptc.description",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "contentDescription"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            13
+          ]
+        }
+      ],
+      "codec": "lang-alt-default",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Read/write x-default only. Preserve other language alternatives in the existing XMP packet; report them as not representable in DOP. Missing x-default requires an explicit language choice."
+    },
+    {
+      "field_id": "iptc.captionWriter",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "contentDescriptionWriter"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            13
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.headline",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "contentHeadline"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            10
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "legacy.supplementalCategories",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "contentOtherCategories"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            14
+          ]
+        }
+      ],
+      "codec": "singleton-bag",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Only a singleton value is covered. Do not guess comma/semicolon splitting; reject multiple values until the DxO encoding is verified."
+    },
+    {
+      "field_id": "iptc.subjectCodes",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "contentSubjectCode"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            9
+          ]
+        }
+      ],
+      "codec": "singleton-bag",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Only a singleton value is covered. Do not guess comma/semicolon splitting; reject multiple values until the DxO encoding is verified. Preserve lexical values and leading zeros; fixture placeholders are not valid controlled-vocabulary examples."
+    },
+    {
+      "field_id": "iptc.cityName",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "imageCity"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            6
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields. Map the legacy location field only; do not merge LocationCreated or LocationShown structures."
+    },
+    {
+      "field_id": "iptc.countryName",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "imageCountry"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            9
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields. Map the legacy location field only; do not merge LocationCreated or LocationShown structures."
+    },
+    {
+      "field_id": "iptc.countryCode",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "imageCountryCode"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            3
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields. Map the legacy location field only; do not merge LocationCreated or LocationShown structures. Preserve lexical values and leading zeros; fixture placeholders are not valid controlled-vocabulary examples."
+    },
+    {
+      "field_id": "iptc.intellectualGenre",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "imageIntellectualGenre"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            13
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.sublocationName",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "imageLocation"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            10
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields. Map the legacy location field only; do not merge LocationCreated or LocationShown structures."
+    },
+    {
+      "field_id": "iptc.sceneCodes",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "imageSceneCode"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            7
+          ]
+        }
+      ],
+      "codec": "singleton-bag",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Only a singleton value is covered. Do not guess comma/semicolon splitting; reject multiple values until the DxO encoding is verified. Preserve lexical values and leading zeros; fixture placeholders are not valid controlled-vocabulary examples."
+    },
+    {
+      "field_id": "iptc.provinceState",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "imageState"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            7
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields. Map the legacy location field only; do not merge LocationCreated or LocationShown structures."
+    },
+    {
+      "field_id": "iptc.usageTerms",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "rightsUsageTerms"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            13
+          ]
+        }
+      ],
+      "codec": "lang-alt-default",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Read/write x-default only. Preserve other language alternatives in the existing XMP packet; report them as not representable in DOP. Missing x-default requires an explicit language choice."
+    },
+    {
+      "field_id": "iptc.copyrightNotice",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "statusCopyrightNotice"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            18
+          ]
+        }
+      ],
+      "codec": "lang-alt-default",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Read/write x-default only. Preserve other language alternatives in the existing XMP packet; report them as not representable in DOP. Missing x-default requires an explicit language choice."
+    },
+    {
+      "field_id": "iptc.creditLine",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "statusCreditLine"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            13
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.instructions",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "statusInstructions"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            14
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.jobid",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "statusJobIdentifier"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            8
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.source",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "statusSource"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            8
+          ]
+        }
+      ],
+      "codec": "text",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Copy literal text. Patch only this property or struct member; preserve sibling fields."
+    },
+    {
+      "field_id": "iptc.title",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "IPTC",
+            "statusTitle"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": [
+            7
+          ]
+        }
+      ],
+      "codec": "lang-alt-default",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Read/write x-default only. Preserve other language alternatives in the existing XMP packet; report them as not representable in DOP. Missing x-default requires an explicit language choice."
+    },
+    {
+      "field_id": "iptc.imageRating",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "Rating"
+          ],
+          "value_type": "integer",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": []
+        }
+      ],
+      "codec": "rating-0-to-5",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Existing transfer accepts 0..5 and rejects XMP -1. This is not a pick/reject mapping."
+    },
+    {
+      "field_id": "photo.colorLabel",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "ColorLabel"
+          ],
+          "value_type": "text",
+          "constraints": {
+            "evidence": "unknown",
+            "max_length": null,
+            "length_unit": "characters"
+          },
+          "observed_lengths": []
+        }
+      ],
+      "codec": "literal-label",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Existing transfer copies text only. Horse uses _LB_LABEL_; DxO uses Yellow. Display-color equivalence and custom-label acceptance are unverified."
+    },
+    {
+      "field_id": "photo.orientation",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "Orientation"
+          ],
+          "value_type": "integer",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": []
+        }
+      ],
+      "codec": "orientation-enum",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Direct TIFF orientation 1..8. User verified normal=1, left rotation=8, then horizontal flip=7 in PhotoLab; Horse has 8 in both formats. Remaining values follow the TIFF convention. No crop/straightening or pixel rotation."
+    },
+    {
+      "field_id": "photo.gpsLatitude",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "GPSLatitude"
+          ],
+          "value_type": "decimal",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": []
+        }
+      ],
+      "codec": "degrees-to-xmp-latitude",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Signed decimal degrees; XMP degrees/minutes or degrees/minutes/seconds with N/S. Decimal arithmetic preserves source precision; application tests cover northern coordinates."
+    },
+    {
+      "field_id": "photo.gpsLongitude",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "GPSLongitude"
+          ],
+          "value_type": "decimal",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": []
+        }
+      ],
+      "codec": "degrees-to-xmp-longitude",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Signed decimal degrees; XMP degrees/minutes or degrees/minutes/seconds with E/W. Decimal arithmetic preserves source precision; application tests cover eastern coordinates."
+    },
+    {
+      "field_id": "photo.gpsAltitude",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "GPSAltitude"
+          ],
+          "value_type": "decimal",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": []
+        }
+      ],
+      "codec": "altitude-and-reference",
+      "status": "implemented",
+      "enabled": true,
+      "notes": "Signed metres in DOP; XMP nonnegative rational plus GPSAltitudeRef 0/1. Missing reference uses EXIF default 0 with a report warning. Negative cases are unit-tested; additional DxO application verification is pending."
+    },
+    {
+      "field_id": "iptc.keywords",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "Keywords"
+          ],
+          "value_type": "table",
+          "constraints": {
+            "evidence": "unknown"
+          },
+          "observed_lengths": []
+        }
+      ],
+      "codec": "keyword-paths",
+      "status": "unverified",
+      "enabled": true,
+      "notes": "Current DOP fixtures have empty keywords and Horse has flat XMP keywords. Hierarchy component order, separators, escaping, parent export and deletions require fixtures."
+    },
+    {
+      "field_id": "development.invert",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "Settings",
+            "Overrides",
+            "ToneCurveMasterPoints"
+          ],
+          "value_type": "table",
+          "constraints": {
+            "evidence": "user"
+          },
+          "observed_lengths": []
+        },
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "Settings",
+            "Overrides",
+            "ToneCurveMasterGamma"
+          ],
+          "value_type": "decimal",
+          "constraints": {
+            "evidence": "user"
+          },
+          "observed_lengths": []
+        },
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "Settings",
+            "Overrides",
+            "ToneCurveActive"
+          ],
+          "value_type": "boolean",
+          "constraints": {
+            "evidence": "user"
+          },
+          "observed_lengths": []
+        }
+      ],
+      "codec": "development.invert",
+      "status": "implemented",
+      "enabled": true,
+      "access": [
+        "read",
+        "write"
+      ],
+      "notes": "Known application recipe; reads recognized explicit settings, errors on ambiguous/custom settings. Missing is distinct from false. Recipe paths are fixed; disable with an override if needed."
+    },
+    {
+      "field_id": "development.bw",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "Settings",
+            "Overrides",
+            "HSLMaster",
+            "Hue"
+          ],
+          "value_type": "integer",
+          "constraints": {
+            "evidence": "user"
+          },
+          "observed_lengths": []
+        },
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "Settings",
+            "Overrides",
+            "HSLMaster",
+            "Saturation"
+          ],
+          "value_type": "integer",
+          "constraints": {
+            "evidence": "user"
+          },
+          "observed_lengths": []
+        },
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "Settings",
+            "Overrides",
+            "ColorGradingActive"
+          ],
+          "value_type": "boolean",
+          "constraints": {
+            "evidence": "user"
+          },
+          "observed_lengths": []
+        },
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "Settings",
+            "Overrides",
+            "HSLActive"
+          ],
+          "value_type": "boolean",
+          "constraints": {
+            "evidence": "user"
+          },
+          "observed_lengths": []
+        }
+      ],
+      "codec": "development.bw",
+      "status": "implemented",
+      "enabled": true,
+      "access": [
+        "read",
+        "write"
+      ],
+      "notes": "Known application recipe; reads recognized explicit settings, errors on ambiguous/custom settings. Missing is distinct from false. Recipe paths are fixed; disable with an override if needed."
+    },
+    {
+      "field_id": "photo.selection",
+      "properties": [
+        {
+          "path": [
+            "Sidecar",
+            "Source",
+            "Items",
+            "*",
+            "ShouldProcess"
+          ],
+          "value_type": "integer",
+          "constraints": {
+            "evidence": "verified",
+            "notes": "Manually verified in PhotoLab 10.4"
+          },
+          "observed_lengths": []
+        }
+      ],
+      "codec": "dop-selection",
+      "status": "implemented",
+      "enabled": true,
+      "access": [
+        "read",
+        "write"
+      ],
+      "notes": "Manually verified: 0 = pick, 1 = reject, 2 = none. No Lightroom XMP equivalent; do not map to rating -1."
+    }
+  ],
+  "applied_overrides": []
+}

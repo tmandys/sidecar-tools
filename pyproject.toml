@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sidecar-tools"
+dynamic = ["version"]
+description = "DOP and XMP sidecar libraries with versioned metadata mappings and batch transfers"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0 AND CC-BY-4.0"
+license-files = ["LICENSE", "NOTICE", "LICENSES/*.txt"]
+
+[project.scripts]
+sidecar-tools = "sidecar_tools.__main__:main"
+
+[project.optional-dependencies]
+dev = ["build>=1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.dynamic]
+version = {attr = "sidecar_tools._version.__version__"}
+
+[tool.setuptools.package-data]
+sidecar_tools = ["py.typed"]
+"sidecar_tools.mappings" = ["data/*.json", "data/*.md", "data/profiles/*.json", "data/vendor/*.json"]
